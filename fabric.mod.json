@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "serumpower",
+  "version": "1.0.0",
+  "name": "Serum Power",
+  "description": "Serum kekuatan super acak.",
+  "environment": "*",
+  "entrypoints": { "main": ["id.serumpower.SerumPower"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25" }
+}
